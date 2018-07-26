@@ -2,7 +2,7 @@
 
 There are many projects for converting models of various formats, to PyTorch's `.pth` format. For this guide, I am going to use a modified version of [jcjohnson's pytorch-vgg](https://github.com/jcjohnson/pytorch-vgg). Other conversion tools may result in compatibility errors with Neural-Style-PT, and I have only tested extensively with pytorch-vgg. 
 
-The unmodified version of jcjohnson's pytorch-vgg should work as well, but there may be unforseen issues with the model definitions, as it relies on [PyTorch's pretrained model definitions](https://github.com/pytorch/vision/blob/master/torchvision/models/vgg.py).
+The unmodified version of jcjohnson's pytorch-vgg should work as well, but there may be unforeseen issues with the model definitions, as it relies on [PyTorch's pretrained model definitions](https://github.com/pytorch/vision/blob/master/torchvision/models/vgg.py). PyTorch also does not have a default NIN model definition. 
 
 
 ---
