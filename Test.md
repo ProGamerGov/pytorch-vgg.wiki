@@ -7,7 +7,7 @@ The unmodified version of jcjohnson's pytorch-vgg should work as well, but there
 
 ---
 
-# Setup
+# Setup:
  
 ---
 ##  Lua/Torch7:
