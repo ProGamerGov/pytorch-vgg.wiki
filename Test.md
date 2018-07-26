@@ -38,6 +38,19 @@ You can follow the setup guide from [Neural-Style-PT's INSTALL.md](https://githu
 
 ---
 
+Installing pytorch-vgg: 
+
+```
+cd ~/
+git clone https://github.com/ProGamerGov/pytorch-vgg.git
+cd pytorch-vgg
+```
+
+We will also need the CaffeLoader script from Neural-Style-PT, for the model definitions: 
+
+```
+wget https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/CaffeLoader.py
+```
 
 Utilizing [a fork](https://github.com/ProGamerGov/pytorch-vgg) of [pytorch-vgg](https://github.com/jcjohnson/pytorch-vgg), below is an example of converting the default VGG-19 model. 
 
