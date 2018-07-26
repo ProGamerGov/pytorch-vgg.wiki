@@ -54,7 +54,7 @@ We will also need the CaffeLoader script from Neural-Style-PT, for the model def
 wget https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/CaffeLoader.py
 ```
 
-Utilizing [a fork](https://github.com/ProGamerGov/pytorch-vgg) of [pytorch-vgg](https://github.com/jcjohnson/pytorch-vgg), below is an example of converting the default VGG-19 model. 
+Below is an example of converting the default VGG-19 model. 
 
 
 First the model is converted to a `.t7` format, from it's `caffemodel` and `prototxt` files: 
