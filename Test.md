@@ -28,3 +28,11 @@ For PyTorch, only the Torch and Torchvision packages are required.
 You can follow the setup guide from [Neural-Style-PT's INSTALL.md](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md) (omitting the Neural-Style-PT specific parts), to get the required PyTorch packages for model conversion. 
 
 ---
+
+# Converting VGG and NIN models to PyTorch's `.pth` format: 
+
+---
+
+
+
+---
