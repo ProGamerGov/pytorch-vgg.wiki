@@ -1,6 +1,8 @@
 Using the timing scripts that I have created for Neural-Style-PT: https://gist.github.com/ProGamerGov/e5e94f8735c1f7991a3e4ad2289e0d01
 
+---
 
+Currently these are the GPUs that I have tested with: 
 
 **Tesla K80:**
 
