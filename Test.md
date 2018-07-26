@@ -1,5 +1,10 @@
 ---
 
+There are many projects for converting models of various formats, to PyTorch's `.pth` format. For this guide, I am going to use a modified version of [jcjohnson's pytorch-vgg](https://github.com/jcjohnson/pytorch-vgg). 
+
+
+---
+
 # Setup
  
 ---
