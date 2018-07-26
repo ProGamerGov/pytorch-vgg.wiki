@@ -2,7 +2,7 @@ Using the timing scripts that I have created for Neural-Style-PT: https://gist.g
 
 ---
 
-Currently these are the GPUs that I have tested with: 
+Currently these are the GPUs that I have tested Neural-Style-PT with: 
 
 **Tesla K80:**
 
