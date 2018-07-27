@@ -37,3 +37,5 @@ LBFGS cudnn autotune | 40 seconds
 Adam nn | 40 seconds
 Adam cudnn | 23 seconds
 Adam cudnn autotune | 24 seconds
+
+---
