@@ -36,17 +36,22 @@ You can follow the setup guide from [Neural-Style-PT's INSTALL.md](https://githu
 
 ---
 
-# Converting VGG and NIN models to PyTorch's `.pth` format: 
+# Installing pytorch-vgg: 
 
 ---
-
-Installing pytorch-vgg: 
 
 ```
 cd ~/
 git clone https://github.com/ProGamerGov/pytorch-vgg.git
 cd pytorch-vgg
 ```
+
+
+---
+
+# Converting VGG and NIN models to PyTorch's `.pth` format: 
+
+---
 
 We will also need the CaffeLoader script from Neural-Style-PT, for the model definitions: 
 
