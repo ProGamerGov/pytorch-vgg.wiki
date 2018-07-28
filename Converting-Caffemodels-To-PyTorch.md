@@ -79,6 +79,6 @@ The `t7_to_state_dict.py` has been modified so that the `--model_name` parameter
 
 ---
 
-You can find a list of Caffemodels that should be compatible with these conversion scripts, on the Neural-Style wiki: https://github.com/jcjohnson/neural-style/wiki/Using-Other-Neural-Models
+You can find a list of Caffe models that should be compatible with these conversion scripts, on the Neural-Style wiki: https://github.com/jcjohnson/neural-style/wiki/Using-Other-Neural-Models
 
 ---
