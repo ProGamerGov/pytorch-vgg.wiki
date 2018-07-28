@@ -54,12 +54,12 @@ wget https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/CaffeL
 
 ---
 
-# Converting VGG and NIN models to PyTorch's `.pth` format: 
+# Usage: 
 
 ---
 
 
-Below is an example of converting the default VGG-19 model that Neural-Style uses, to a `.pth` format:  
+Below is an example of converting the default VGG-19 model that Neural-Style uses, to PyTorch's `.pth` format:  
 
 
 First the model is converted to a `.t7` format, from it's `caffemodel` and `prototxt` files: 
