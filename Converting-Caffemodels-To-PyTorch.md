@@ -7,7 +7,7 @@ The unmodified version of jcjohnson's pytorch-vgg should work as well, but there
 
 ---
 
-# Setup:
+# Dependencies:
  
 ---
 ##  Lua/Torch7:
@@ -46,6 +46,11 @@ git clone https://github.com/ProGamerGov/pytorch-vgg.git
 cd pytorch-vgg
 ```
 
+We will also need the CaffeLoader script from Neural-Style-PT, for the model definitions: 
+
+```
+wget https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/CaffeLoader.py
+```
 
 ---
 
@@ -53,11 +58,6 @@ cd pytorch-vgg
 
 ---
 
-We will also need the CaffeLoader script from Neural-Style-PT, for the model definitions: 
-
-```
-wget https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/CaffeLoader.py
-```
 
 Below is an example of converting the default VGG-19 model that Neural-Style uses, to a `.pth` format:  
 
